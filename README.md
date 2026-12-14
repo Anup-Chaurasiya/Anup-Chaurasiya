@@ -41,9 +41,9 @@ These days, I am especially interested in making AI products **reliable, useful,
 
 ## Experience
 
-###Full-Stack AI Engineer - Krut AI
+###Full-Stack AI Engineer - Digimoksha Solutions
 
-**Jun 2025 - Nov 2026**
+**Jul 2025 - Nov 2026**
 
 - Built the complete AI candidate pipeline end-to-end: resume upload, LLM scoring, and automated interview scheduling.
 - Reduced manual recruiter effort by **75%** and cut time-to-shortlist from days to hours.
@@ -65,11 +65,11 @@ These days, I am especially interested in making AI products **reliable, useful,
 
 ## Featured Project
 
-### [Twerz](http://twerz.com/) - Production AI Career SaaS
+### [Twerz](http://twerz.com/) - Production AI Career Application
 
 **Next.js • FastAPI • PostgreSQL • LangChain • Docker • Redis • Google OAuth • Razorpay**
 
-- Founded and launched a production AI career SaaS used by **10+ job seekers**.
+- Founded and launched a production AI career application used by **10+ job seekers**.
 - Built workflows for JD analysis, resume tailoring, ATS scoring, PDF/DOCX resume generation, and job application tracking.
 - Engineered an evidence-grounded LLM pipeline that prevents fabricated skills, experience, and achievements in AI-generated resumes.
 - Designed secure backend systems with FastAPI, PostgreSQL, background workers, Google OAuth/JWT auth, Razorpay payments, and monitoring.
