@@ -65,6 +65,18 @@ These days, I am especially interested in making AI products **reliable, useful,
 
 ## Featured Project
 
+### [ResolveAI](https://resolveai.twerz.com/) – AI-Powered RAG Support Platform
+
+**Python • FastAPI • LangGraph • LangChain • Qdrant • FastEmbed • React • TypeScript • Docker**
+
+- Built an end-to-end RAG-powered AI support platform for answering user queries using information retrieved from uploaded knowledge-base documents.
+- Engineered document ingestion and processing pipelines with text extraction, chunking, embedding generation, and vector storage using Qdrant.
+- Implemented semantic search, relevance scoring, and reranking to retrieve contextually relevant information from documents.
+- Developed stateful AI workflows using LangGraph, combining knowledge retrieval, LLM reasoning, and citation-backed response generation.
+- Implemented real-time response streaming using Server-Sent Events (SSE), conversation memory, and source attribution for transparent answers.
+- Built a React and TypeScript interface with FastAPI backend, API-key authentication, rate limiting, and OpenTelemetry-based tracing.
+- Added automated testing with 32 tests and 81% code coverage, and containerized the application using Docker.
+
 ### [Twerz](http://twerz.com/) - Production AI Career Application
 
 **Next.js • FastAPI • PostgreSQL • LangChain • Docker • Redis • Google OAuth • Razorpay**
