@@ -8,7 +8,7 @@
 <p align="center">
   <a href="mailto:anupchaurasiya81@gmail.com">Email</a> •
   <a href="https://www.linkedin.com/in/anupchaurasiya/">LinkedIn</a> •
-  <a href="https://portfolio.twerz.com/">Portfolio</a>
+  <a href="https://anupchaurasiya.twerz.com/">Portfolio</a>
 </p>
 
 <p align="center">
@@ -41,9 +41,9 @@ These days, I am especially interested in making AI products **reliable, useful,
 
 ## Experience
 
-###Full-Stack AI Engineer - Digimoksha Solutions
+###Full-Stack AI Engineer - Krut AI
 
-**Jul 2025 - Nov 2026**
+**Jul 2025 - Oct 2026**
 
 - Built the complete AI candidate pipeline end-to-end: resume upload, LLM scoring, and automated interview scheduling.
 - Reduced manual recruiter effort by **75%** and cut time-to-shortlist from days to hours.
@@ -52,9 +52,9 @@ These days, I am especially interested in making AI products **reliable, useful,
 - Reduced pipeline latency by **30%** and improved interview attendance by reducing no-shows by **40%**.
 - Designed scalable GraphQL APIs and REST endpoints with response times under **200ms**.
 
-###Software Engineer Intern - Upsellity AI
+###Software Engineer - Upsellity AI
 
-**Jan 2025 - Jun 2025**
+**Nov 2024 - Jun 2025**
 
 - Engineered a production Shopify application with Node.js, building backend services, GraphQL APIs, database-driven business logic, and third-party integrations.
 - Built AI-powered upsell and cross-sell workflows to help merchants increase Average Order Value.
@@ -77,7 +77,7 @@ These days, I am especially interested in making AI products **reliable, useful,
 - Built a React and TypeScript interface with FastAPI backend, API-key authentication, rate limiting, and OpenTelemetry-based tracing.
 - Added automated testing with 32 tests and 81% code coverage, and containerized the application using Docker.
 
-### [Twerz](http://twerz.com/) - Production AI Career Application
+### [AI Career](http://resume.twerz.com/) -  Application
 
 **Next.js • FastAPI • PostgreSQL • LangChain • Docker • Redis • Google OAuth • Razorpay**
 
