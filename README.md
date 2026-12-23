@@ -2,7 +2,7 @@
 
 <h3 align="center">
   Full-Stack AI Engineer building production AI products, real-time voice AI,
-  RAG systems, agent workflows, and scalable SaaS platforms.
+  RAG systems, agent workflows, and scalable AI Applications.
 </h3>
 
 <p align="center">
