@@ -77,7 +77,7 @@ These days, I am especially interested in making AI products **reliable, useful,
 - Built a React and TypeScript interface with FastAPI backend, API-key authentication, rate limiting, and OpenTelemetry-based tracing.
 - Added automated testing with 32 tests and 81% code coverage, and containerized the application using Docker.
 
-### [AI Career](http://resume.twerz.com/) -  Application
+### [CareerOS](http://resume.twerz.com/) - AI Career Application
 
 **Next.js • FastAPI • PostgreSQL • LangChain • Docker • Redis • Google OAuth • Razorpay**
 
